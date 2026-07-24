@@ -1,8 +1,7 @@
 # ReportPortal on minikube with analyzer-ng as THE analyzer
 
 This directory deploys ReportPortal on a local minikube cluster with the stock
-`service-auto-analyzer` (OpenSearch-based) replaced by **analyzer-ng** (PostgreSQL
-+ pgvector). analyzer-ng gets its own `pgvector/pgvector:pg16` database; ReportPortal
+`service-auto-analyzer` (OpenSearch-based) replaced by **analyzer-ng** (PostgreSQL + pgvector). analyzer-ng gets its own `pgvector/pgvector:pg16` database; ReportPortal
 keeps its own bitnami PostgreSQL for application data.
 
 ```
